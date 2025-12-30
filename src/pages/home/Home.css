@@ -1,0 +1,75 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.header {
+    background-image: url('../../assets/homebig.png');
+    background-size:cover;
+    background-position:center;
+    height: 100vh;
+    position: relative;
+    z-index: 1;
+}
+
+.home-h1 {
+    font-size: 75px;
+    color: white;
+    font-weight: 400;
+    padding-top: 230px;
+    padding-left: 120px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.home-btn {
+    width: 150px;
+    height: 53px;
+    border: 2px solid white;
+    background-color: transparent;
+    color: white;
+    font-size: 17px;
+    margin-left: 120px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.home-btn:hover {
+    border: 2px solid rgb(210, 210, 210);
+    transition: all 0.3s;
+}
+
+.carsdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    justify-self: center;
+    width: 1050px;
+}
+
+.carspp {
+    color: grey;
+    font-size: 12px;
+    margin-left: 200px;
+    line-height: 20px;
+}
+
+.yourporsche {
+    font-size: 70px;
+    margin-left: 70px;
+    font-weight: 300;
+}
+
+.bigcartcarshomediv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-self: center;
+    gap: 30px;
+}
+
+.discover {
+    font-size: 40px;
+    text-align: center;
+    font-weight: 600;
+}

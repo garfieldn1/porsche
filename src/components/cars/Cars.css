@@ -1,0 +1,30 @@
+.bigcars {
+    width: 320px;
+    height: 320px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.carsimage {
+    z-index: 1;
+    width: 320px;
+    height: 320px;
+    border-radius: 10px;
+    position: relative;
+    transition: all 0.4s;
+}
+
+.carsimage:hover{
+    transform: scale(1.05);
+    transition: all 0.4s;
+}
+
+.carsp {
+    z-index: 2;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+    margin-top: -60px;
+    margin-left: 30px
+}

@@ -1,0 +1,88 @@
+.footerbig {
+    background-color: black;
+    height: 1013px;
+    display: grid;
+    justify-content: center;
+    color: white;
+    font-family: 'Porsche Next', 'Arial Narrow', Arial, 'Heiti SC', SimHei, sans-serif;
+}
+
+.footertop {
+    width: 1400px;
+    margin-top: 90px;
+}
+
+.any {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.a {
+    color: white;
+}
+
+.footerp {
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.footerp:hover {
+    background-color: #404044;
+}
+
+.get {
+    width: 300px;
+    height: 53px;
+    background-color: white;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+.fa-brandss {
+    width: 54px;
+    height: 54px;
+    background-color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.footerdiv {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.is {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ftexts {
+    display: flex;
+    align-items: end;
+    gap: 200px;
+}
+
+.fhr {
+    background-color: #404044;
+    height: 1px;
+    width: 100%;
+}
+
+.anyany {
+    font-size: 16px;
+}
+
+.anyanyy {
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.fp {
+    text-align: center;
+    font-size: 60px;
+}
